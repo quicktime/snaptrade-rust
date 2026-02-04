@@ -1,0 +1,22 @@
+[package]
+name = "snaptrade"
+version = "0.1.0"
+edition = "2021"
+description = "Lightweight SnapTrade API client for Rust"
+license = "MIT"
+
+[[example]]
+name = "test_connection"
+
+[dependencies]
+reqwest = { version = "0.12", features = ["json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+sha2 = "0.10"
+hmac = "0.12"
+base64 = "0.22"
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1", features = ["v4"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+hex = "0.4"
