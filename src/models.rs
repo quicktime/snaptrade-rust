@@ -29,9 +29,9 @@ pub struct DeleteUserResponse {
     pub user_id: Option<String>,
 }
 
-#[derive(Debug, Deserialize)]
-#[serde(rename_all = "camelCase")]
+#[derive(Debug, Clone, Deserialize)]
 pub struct LoginRedirect {
+    #[serde(alias = "redirectUri", alias = "redirectURI", alias = "redirect_uri")]
     pub redirect_uri: String,
 }
 
